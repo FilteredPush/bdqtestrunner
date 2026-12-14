@@ -1,6 +1,10 @@
 # bdqtestrunner
 Tool for validating TDWG Biodiversity Data Quality TG2 test implementations in FilteredPush libraries against the BDQ TG2 test data set.
 
+DOI: 10.5281/zenodo.13932177
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.13932177.svg)](https://doi.org/10.5281/zenodo.13932177)
+
 ## Build
 
 mvn package
